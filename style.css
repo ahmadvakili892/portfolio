@@ -190,6 +190,32 @@ footer a:focus-visible {
     text-decoration: underline;
 }
 
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 72px max(24px, calc((100% - 1120px) / 2));
+}
+
+.page h1 {
+    font-size: 40px;
+}
+
+.page h2 {
+    font-size: 30px;
+    margin-top: 24px;
+}
+
+.page article {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: var(--carte);
+    border: 1px solid var(--bordure);
+    border-radius: 4px;
+    padding: 24px;
+}
+
 /* Tablette */
 @media (max-width: 900px) {
     #competences {
@@ -213,6 +239,10 @@ footer a:focus-visible {
 
     #competences {
         grid-template-columns: 1fr;
+        padding: 40px 24px;
+    }
+
+        .page {
         padding: 40px 24px;
     }
 }
